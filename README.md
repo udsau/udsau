@@ -1,5 +1,3 @@
-## Hey, I'm Udita :)
-
 CSE Undergraduate | Robotics | Web Development | Embedded Systems
 
 <picture>
